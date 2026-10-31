@@ -38,5 +38,8 @@ pip install torch-geometric==2.5.2
 * Google Drive:[`Link`](https://drive.google.com/drive/folders/1icD36aDCUqMbg014oWeOWuA0-mFQOg74?usp=drive_link).
 
 ## Tutorial
-Tutorial 1: Spatial domain label transfer and differential frequency domain analysis.<br>
-* Tutorial 1: [`RCC dataset`](https://github.com/Gut2Sdu/MultiGFT/blob/main/tutorial/Tutorial%201.%20Spatial%20domain%20label%20transfer.ipynb).<br>
+Tutorial 1: Spatial domain label transfer and novel domain identification.<br>
+* Tutorial 1: [`DLPFC dataset`](https://github.com/Gut2Sdu/MultiGFT/blob/main/tutorial/Tutorial%201.%20Spatial%20domain%20label%20transfer%20and%20novel%20domain%20identification.ipynb).<br>
+
+Tutorial 2: Spatial domain label transfer and differential frequency domain analysis.<br>
+* Tutorial 2: [`RCC dataset`](https://github.com/Gut2Sdu/MultiGFT/blob/main/tutorial/Tutorial%202.%20Spatial%20domain%20label%20transfer%20and%20differential%20frequency%20domain%20analysis.ipynb).<br>
