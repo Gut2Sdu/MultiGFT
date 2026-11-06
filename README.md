@@ -43,3 +43,10 @@ Tutorial 1: Spatial domain label transfer and novel domain identification.<br>
 
 Tutorial 2: Spatial domain label transfer and differential frequency domain analysis.<br>
 * Tutorial 2: [`RCC dataset`](https://github.com/Gut2Sdu/MultiGFT/blob/main/tutorial/Tutorial%202.%20Spatial%20domain%20label%20transfer%20and%20differential%20frequency%20domain%20analysis.ipynb).<br>
+
+Tutorial 3: Reference based spatial domain-phenotype association analysis.<br>
+* Tutorial 3: [`IPF dataset`](https://github.com/Gut2Sdu/MultiGFT/blob/main/tutorial/Tutorial3.%20Reference%20based%20spatial%20domain-phenotype%20association%20analysis.py).<br>
+
+Tutorial 4: Reference free spatial domain-phenotype association analysis.<br>
+* Tutorial 4: [`TNBC dataset`](https://github.com/Gut2Sdu/MultiGFT/blob/main/tutorial/Tutorial4.%20Reference%20free%20spatial%20domain-phenotype%20association%20analysis.py).<br>
+
