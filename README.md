@@ -25,7 +25,7 @@ Install PyTorch with CUDA support (Example: PyTorch 2.4.1 with CUDA 12.4 ):
 ```
 pip install torch==2.4.1 torchvision==0.19.1 torchaudio==2.4.1 --index-url https://download.pytorch.org/whl/cu124
 ```
-Install the PyTorch Geometric dependencies compatible with PyTorch 2.4.1 and CUDA 12.4:
+Install the PyTorch Geometric dependencies (Example: compatible with PyTorch 2.4.1 and CUDA 12.4):
 ```
 pip install pyg_lib torch_scatter torch_sparse torch_cluster torch_spline_conv -f https://data.pyg.org/whl/torch-2.4.1+cu124.html
 ```
