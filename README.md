@@ -6,7 +6,7 @@ MultiGFT resolves disease state-associated spatial niches across multiple slices
 ### Step1. Clone repository
 Clone the MultiGFT repository:
 ```
-git clone https://github.com/your-username/MultiGFT.git
+git clone https://github.com/Gut2Sdu/MultiGFT.git
 cd MultiGFT
 ```
 
