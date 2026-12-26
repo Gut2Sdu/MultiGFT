@@ -1,0 +1,14 @@
+name: MultiGFT
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - bioconda::mygene
+  - pip
+  - pip:
+      - SpaGFT
+      - scanpy==1.9.1
+      - matplotlib==3.5.2
+      - numpy<2
+      - anndata<0.10
