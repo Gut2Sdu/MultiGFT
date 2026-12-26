@@ -13,7 +13,7 @@ cd MultiGFT
 ### Step2. Create env
 Create the environment using the provided configuration file:
 ```
-conda env create -f environment.yml
+conda create -n MultiGFT
 ```
 Activate the environment:
 ```
