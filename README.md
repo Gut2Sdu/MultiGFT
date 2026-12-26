@@ -13,7 +13,7 @@ cd MultiGFT
 ### Step2. Create env
 Create the environment using the provided configuration file:
 ```
-conda create -n MultiGFT
+conda create -n MultiGFT python=3.8
 ```
 Activate the environment:
 ```
@@ -32,6 +32,12 @@ pip install pyg_lib torch_scatter torch_sparse torch_cluster torch_spline_conv -
 Install PyTorch Geometric:
 ```
 pip install torch-geometric==2.5.2
+```
+
+### Step4. Install additional dependencies
+Install environment.yml:
+```
+conda env update -n MultiGFT -f environment.yml
 ```
 
 ## Dataset
